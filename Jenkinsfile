@@ -10,7 +10,7 @@ pipeline {
     }
 
     environment {
-        DOCKERHUB_REPO = 'YOUR_DOCKERHUB_USERNAME/python-devsecops-demo'
+        DOCKERHUB_REPO = 'dilnaa/python-devsecops-demo'
         IMAGE_TAG = "${BUILD_NUMBER}"
         SONAR_PROJECT_KEY = 'python-devsecops-demo'
     }
